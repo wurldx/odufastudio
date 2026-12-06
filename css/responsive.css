@@ -110,6 +110,23 @@
   .footer-nav {
     gap: 18px 22px;
   }
+
+  .not-found-section {
+    min-height: calc(100svh - var(--nav-height));
+    padding: calc(var(--nav-height) + 32px) 20px 36px;
+  }
+
+  .not-found-code {
+    font-size: clamp(7rem, 38vw, 10rem);
+  }
+
+  .not-found-content h1 {
+    margin-top: 22px;
+  }
+
+  .not-found-content p {
+    margin-top: 14px;
+  }
 }
 
 /* ---------- Small phone: <= 400px ---------- */
